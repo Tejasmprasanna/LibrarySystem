@@ -1,0 +1,9 @@
+[INFO][2025:10:31-1:34:40:168] - Number of files added:47
+[INFO][2025:10:31-1:34:40:341] - Number of files deleted:0
+[INFO][2025:10:31-1:34:40:343] - Folder Path:C:/Users/tejo/AppData/Roaming/SPB_Data/cdssetup/workspace
+[INFO][2025:10:31-1:34:40:359] - Downloading component database
+[INFO][2025:10:31-1:34:40:378] - Home:C:\Users\tejo\AppData\Roaming\SPB_Data
+[INFO][2025:10:31-1:34:40:378] - UserName:tejas1.mitblr2024@learner.manipal.edu
+[INFO][2025:10:31-1:34:40:391] - Server is running @ http://0.0.0.0:58280 at time : Fri Oct 31 2025 01:34:39 GMT+0530 (India Standard Time) Tool:Capture
+[INFO][2025:10:31-1:34:40:400] - Port:58280 Cloud Server - https://pcb.cadence.com
+[INFO][2025:10:31-1:34:40:411] - Logging State: OFF

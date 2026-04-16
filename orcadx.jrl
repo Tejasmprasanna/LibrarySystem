@@ -1,0 +1,110 @@
+\t (00:00:12) orcadx 25.1 P001 (4349869) [9/14/2025] Windows SPB 64-bit Edition
+\t (00:00:12)     Journal start - Sat Nov  1 21:51:21 2025
+\t (00:00:12)         Host=OMEN User=tejo Pid=6708 CPUs=12
+\t (00:00:12) CmdLine= C:\Cadence\OrCADX_25.1\tools\bin\unison.exe -layout -orcadx
+\t (00:00:12) 
+\t (00:00:12) Loading axlcore.cxt 
+\t (00:00:12) Starting new design...
+\i (00:00:15) trapsize 10500
+\i (00:00:16) opencd C:/Users/tejo/AppData/Roaming/SPB_Data/Untitled_2.brd 
+\t (00:00:16) Opening existing design...
+\i (00:00:16) trapsize 60000
+\d (00:00:16) Design opened: C:/Users/tejo/AppData/Roaming/SPB_Data/Untitled_2.brd
+\i (00:00:16) trapsize 3906
+\i (00:00:17) QtSignal PropertyPadstackWidget PropertyPadstackEditMode CurrentIndexChanged 0
+\i (00:00:17) QtSignal PropertyPadstackWidget copperPadLayer CurrentIndexChanged 0
+\i (00:00:17) QtSignal PropertyPadstackWidget copperPadType CurrentIndexChanged 0
+\i (00:00:20) trapsize 5146
+\t (00:00:22) Loading consmgr.cxt 
+\t (00:00:22) Loading acns_formula.cxt 
+\i (00:00:22) trapsize 5150
+\i (00:00:22) QtSignal Property_Docked_PadstackWidget PropertyPadstackEditMode CurrentIndexChanged +
+\i (00:00:22) QtSignal 0
+\i (00:00:22) QtSignal Property_Docked_PadstackWidget copperPadLayer CurrentIndexChanged 0
+\i (00:00:22) QtSignal Property_Docked_PadstackWidget copperPadType CurrentIndexChanged 0
+\i (00:00:24) trapsize 5141
+\i (00:00:24) trapsize 5254
+\i (00:00:25) QtSignal Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (00:00:25) QtSignal "CP_ALLEGRO_CONSTRAINTS_DOCK"
+\i (00:00:31) QtSignal UCP3DSystemDockWidget 3DXSystemDesignPanel refresh
+\i (00:00:31) QtSignal Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (00:00:31) QtSignal "CP_ALLEGRO_CONSTRAINTS_DOCK"
+\i (00:00:31) updateport ReportsPane
+\i (00:00:31) updateport SearchPane
+\i (00:00:32) updateport VisibilityPane
+\i (00:00:32) updateport CMPanelPort
+\i (00:00:32) updateport PropPane
+\i (00:00:33) updateport CVPane
+\i (00:00:33) tab 
+\e (00:00:33) No command active
+\i (00:00:33) tab 
+\e (00:00:33) No command active
+\i (00:00:33) ucpedit 
+\i (00:00:33) updateport ReportsPane
+\i (00:00:33) updateport SearchPane
+\i (00:00:33) updateport VisibilityPane
+\i (00:00:38) drag_start grid -7.90 -21.88
+\i (00:00:38) ucp_move 
+\t (00:00:38) Pick new location for the element(s).
+\i (00:00:38) drag_stop grid -1006.16 -725.91
+\i (00:00:39) updateport ReportsPane
+\i (00:00:39) updateport SearchPane
+\i (00:00:39) updateport PropPane
+\i (00:00:39) ucp_shape_edit_mode 
+\i (00:00:39) ucpedit 
+\i (00:00:39) updateport ReportsPane
+\i (00:00:39) updateport SearchPane
+\i (00:00:39) updateport VisibilityPane
+\i (00:00:39) updateport PropPane
+\i (00:00:40) drag_start grid -974.63 -736.42
+\i (00:00:40) drag shape main 
+\i (00:00:41) drag_stop grid -1079.71 -1261.82
+\i (00:00:41) updateport ReportsPane
+\i (00:00:41) updateport SearchPane
+\i (00:00:41) updateport VisibilityPane
+\i (00:00:41) updateport PropPane
+\i (00:00:41) ucpedit 
+\i (00:00:42) pick grid -1079.71 -1261.82
+\t (00:00:42) last pick:  -1079.71 -1261.82
+\i (00:00:42) pick grid dbl -1079.71 -1261.82
+\t (00:00:42) last pick:  -1079.71 -1261.82
+\i (00:00:42) click shape main 
+\i (00:00:42) ucpedit 
+\i (00:00:47) drag_start grid 4983.35 1985.13
+\i (00:00:47) ucp_move_shape_from_shape_edit 
+\t (00:00:47) No valid items selected for the current operation, exiting.
+\i (00:00:47) ucp_shape_edit_mode 
+\i (00:00:47) updateport ReportsPane
+\i (00:00:47) updateport SearchPane
+\i (00:00:47) updateport VisibilityPane
+\i (00:00:47) updateport PropPane
+\i (00:00:47) ucpedit 
+\i (00:00:48) drag_stop grid 6549.03 1890.56
+\i (00:00:55) QtSignal MainCanvas XtalkPrefDialog closed
+\i (00:00:55) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (00:00:55) QtSignal MainCanvas DCResistPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas TopXpPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas IRDropPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas ThermalModelSetupDialog closed
+\i (00:00:55) QtSignal MainCanvas IRDropVRMSetupDialog closed
+\i (00:00:55) QtSignal MainCanvas ERCDesignSetupCompsDialog closed
+\i (00:00:55) QtSignal MainCanvas InterConnModelExtPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas ThermalPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas ImpPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas RfltPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas IRDropSINKSetupDialog closed
+\i (00:00:55) QtSignal MainCanvas ERCDesignSetupXNetsDialog closed
+\i (00:00:55) QtSignal MainCanvas ReturnPathPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas RpGrpSel closed
+\i (00:00:55) QtSignal MainCanvas ImpGrpSel closed
+\i (00:00:55) QtSignal MainCanvas CplPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas IDAPrefDialogWHelp closed
+\i (00:00:55) QtSignal MainCanvas DesignSetupPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas PwrIndPrefDialog closed
+\i (00:00:55) QtSignal MainCanvas ThermalCompSetupDialog closed
+\i (00:00:55) QtSignal MainCanvas CplGrpSel closed
+\i (00:00:55) QtSignal MainCanvas PkgModelParamDialog closed
+\i (00:00:55) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (00:00:55) QtSignal MainCanvas DCRMeasSetupDialog closed
+\i (00:00:56) QtSignal MainCanvas TopXpLayoutLinkNewDialog closed
+\t (00:01:02)     Journal end - Sat Nov  1 21:52:10 2025

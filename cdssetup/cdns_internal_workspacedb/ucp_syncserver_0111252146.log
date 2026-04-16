@@ -1,0 +1,93 @@
+HOME:C:/Users/tejo/AppData/Roaming/SPB_Data
+Server is running @ http://0.0.0.0:53889 at time : Sat Nov 01 2025 21:46:13 GMT+0530 (India Standard Time)
+cmd for checking orcadx license for license mode :  - sul is : c:/cadence/orcadx_25.1/tools/bin/orLicenseCheckUtility.exe
+orcadx license found for license mode : - sul
+[INFO][2025:11:01-21:46:13:883] - Number of files added:2
+[INFO][2025:11:01-21:46:13:885] - Number of files deleted:0
+[INFO][2025:11:01-21:46:13:903] - Folder Path:C:/Users/tejo/AppData/Roaming/SPB_Data/cdssetup/workspace
+START SUCCESS
+[INFO][2025:11:01-21:46:13:989] - Home:C:\Users\tejo\AppData\Roaming\SPB_Data
+[INFO][2025:11:01-21:46:13:990] - UserName:tejas1.mitblr2024@learner.manipal.edu
+[INFO][2025:11:01-21:46:14:14] - Server is running @ http://0.0.0.0:53889 at time : Sat Nov 01 2025 21:46:13 GMT+0530 (India Standard Time)
+[INFO][2025:11:01-21:46:14:35] - Port:53889 Cloud Server - https://pcb.cadence.com
+[INFO][2025:11:01-21:46:14:59] - Logging State: OFF
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}
+{
+  statusCode: 500,
+  STATUS: 'ERROR',
+  message: 'RDS connection for TS Failed. Server reset or database failure'
+}

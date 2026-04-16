@@ -1,0 +1,73 @@
+\t (00:00:12) orcadx 25.1 P001 (4349869) [9/14/2025] Windows SPB 64-bit Edition
+\t (00:00:12)     Journal start - Sat Nov  1 21:47:41 2025
+\t (00:00:12)         Host=OMEN User=tejo Pid=18756 CPUs=12
+\t (00:00:12) CmdLine= C:\Cadence\OrCADX_25.1\tools\bin\unison.exe -layout -orcadx
+\t (00:00:12) 
+\t (00:00:12) Loading axlcore.cxt 
+\t (00:00:12) Starting new design...
+\i (00:00:15) trapsize 10500
+\i (00:00:15) opencd C:/Users/tejo/AppData/Roaming/SPB_Data/Untitled_2.brd 
+\t (00:00:15) Opening existing design...
+\i (00:00:15) trapsize 60000
+\d (00:00:16) Design opened: C:/Users/tejo/AppData/Roaming/SPB_Data/Untitled_2.brd
+\i (00:00:16) trapsize 3906
+\i (00:00:17) QtSignal PropertyPadstackWidget PropertyPadstackEditMode CurrentIndexChanged 0
+\i (00:00:17) QtSignal PropertyPadstackWidget copperPadLayer CurrentIndexChanged 0
+\i (00:00:17) QtSignal PropertyPadstackWidget copperPadType CurrentIndexChanged 0
+\i (00:00:20) trapsize 5146
+\t (00:00:23) Loading consmgr.cxt 
+\t (00:00:23) Loading acns_formula.cxt 
+\i (00:00:23) trapsize 5150
+\i (00:00:23) QtSignal Property_Docked_PadstackWidget PropertyPadstackEditMode CurrentIndexChanged +
+\i (00:00:23) QtSignal 0
+\i (00:00:23) QtSignal Property_Docked_PadstackWidget copperPadLayer CurrentIndexChanged 0
+\i (00:00:23) QtSignal Property_Docked_PadstackWidget copperPadType CurrentIndexChanged 0
+\i (00:00:25) trapsize 5141
+\i (00:00:25) trapsize 5254
+\i (00:00:26) QtSignal Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (00:00:26) QtSignal "CP_ALLEGRO_CONSTRAINTS_DOCK"
+\i (00:00:33) QtSignal UCP3DSystemDockWidget 3DXSystemDesignPanel refresh
+\i (00:00:34) QtSignal Allegro_Property_Dock_Pane_Accordion_Container PropertySelectionFilterWidget DockedTabWidgetSwitch +
+\i (00:00:34) QtSignal "CP_ALLEGRO_CONSTRAINTS_DOCK"
+\i (00:00:34) updateport ReportsPane
+\i (00:00:34) updateport SearchPane
+\i (00:00:39) updateport VisibilityPane
+\i (00:00:39) updateport CMPanelPort
+\i (00:00:39) updateport PropPane
+\i (00:00:39) updateport CVPane
+\i (00:00:39) ucpedit 
+\i (00:00:39) drag_start grid -165.52 3477.25
+\i (00:00:39) updateport ReportsPane
+\i (00:00:39) updateport SearchPane
+\i (00:00:39) updateport VisibilityPane
+\i (00:00:39) drag_stop 1673.36 2310.87
+\i (00:00:50) pick grid -1174.28 3162.01
+\t (00:00:50) last pick:  -1174.28 3162.01
+\i (00:00:52) QtSignal MainCanvas TopXpPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas IRDropPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas CplGrpSel closed
+\i (00:00:52) QtSignal MainCanvas IRDropSINKSetupDialog closed
+\i (00:00:52) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (00:00:52) QtSignal MainCanvas IDAPrefDialogWHelp closed
+\i (00:00:52) QtSignal MainCanvas ERCDesignSetupCompsDialog closed
+\i (00:00:52) QtSignal MainCanvas DesignSetupPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas DCRMeasSetupDialog closed
+\i (00:00:52) QtSignal MainCanvas RpGrpSel closed
+\i (00:00:52) QtSignal MainCanvas ThermalCompSetupDialog closed
+\i (00:00:52) QtSignal MainCanvas ImpPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas ERCDesignSetupXNetsDialog closed
+\i (00:00:52) QtSignal MainCanvas PwrIndPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas InterConnModelExtPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas DCResistPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas ThermalModelSetupDialog closed
+\i (00:00:52) QtSignal MainCanvas PkgModelParamDialog closed
+\i (00:00:52) QtSignal MainCanvas CplPrefDialog closed
+\i (00:00:52) QtSignal EditViaWidgetCMPanel DrawOptionsDlg closed
+\i (00:00:52) QtSignal MainCanvas ImpGrpSel closed
+\i (00:00:52) QtSignal MainCanvas IRDropVRMSetupDialog closed
+\i (00:00:52) QtSignal MainCanvas RfltPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas ReturnPathPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas XtalkPrefDialog closed
+\i (00:00:52) QtSignal MainCanvas ThermalPrefDialog closed
+\i (00:00:53) QtSignal MainCanvas TopXpLayoutLinkNewDialog closed
+\t (00:00:59)     Journal end - Sat Nov  1 21:48:29 2025
